@@ -14,3 +14,9 @@ This repository provides the [Tailwindcss](https://tailwindcss.com) Demo applica
 (require 'eaf)
 (require 'eaf-vue-tailwindcss)
 ```
+
+### Development
+
+Use Node.js 22.13+ (22.x) or 24+ and npm. Tailwind CSS 4 requires a recent Qt WebEngine with Chromium 111 or newer. Run `npm ci` to install the locked dependencies, then `npm run serve` for the Vite development server.
+
+Run `npm run lint` and `npm run build` before opening the demo with `M-x eaf-open-tailwindcss`. EAF loads the built `dist/index.html` from disk. Rebuild after editing the Vue components or Tailwind styles.
